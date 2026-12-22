@@ -1,15 +1,33 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#fffefe" xmlns="http://www.w3.org/2000/svg">
-    <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2f80ed }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
-    .gray { fill: #858585 }
-    </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
-    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
-      <tspan x="25" dy="18" class="gray">OK</tspan>
-    </text>
-    </svg>
-  
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="130" viewBox="0 0 495 130" role="img" aria-label="Ahmedali3ff GitHub stats">
+  <style>
+    .card { fill: #ffffff; stroke: #d8dee4; }
+    .title { fill: #1f2328; }
+    .muted { fill: #656d76; }
+    .accent { fill: #0969da; }
+    .track { fill: #eaeef2; }
+    .bar1 { fill: #0969da; } .bar2 { fill: #1a7f37; } .bar3 { fill: #8250df; }
+    .bar4 { fill: #bc4c00; } .bar5 { fill: #cf222e; } .bar6 { fill: #0a7ea4; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #0d1117; stroke: #30363d; }
+      .title { fill: #e6edf3; }
+      .muted { fill: #8b949e; }
+      .accent { fill: #58a6ff; }
+      .track { fill: #21262d; }
+      .bar1 { fill: #58a6ff; } .bar2 { fill: #3fb950; } .bar3 { fill: #a371f7; }
+      .bar4 { fill: #db6d28; } .bar5 { fill: #f85149; } .bar6 { fill: #39c5cf; }
+    }
+</style>
+  <rect class="card" x="0.5" y="0.5" width="494" height="129" rx="10" stroke-width="1"/>
+  <text class="accent" x="62" y="62" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">140</text>
+  <text class="muted" x="62" y="86" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Commits</text>
+  <text class="accent" x="186" y="62" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">52</text>
+  <text class="muted" x="186" y="86" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Pull requests</text>
+  <line x1="124" y1="34" x2="124" y2="94" stroke="#d8dee4" stroke-width="1" opacity="0.6"/>
+  <text class="accent" x="309" y="62" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">209</text>
+  <text class="muted" x="309" y="86" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Contributions</text>
+  <line x1="248" y1="34" x2="248" y2="94" stroke="#d8dee4" stroke-width="1" opacity="0.6"/>
+  <text class="accent" x="433" y="62" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700">17</text>
+  <text class="muted" x="433" y="86" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Repositories</text>
+  <line x1="371" y1="34" x2="371" y2="94" stroke="#d8dee4" stroke-width="1" opacity="0.6"/>
+  <text class="muted" x="248" y="115" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" opacity="0.8">github.com/Ahmedali3ff · last 12 months</text>
+</svg>

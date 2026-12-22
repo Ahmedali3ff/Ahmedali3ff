@@ -254,6 +254,7 @@ Problem Solving
 </table>
 
 </div>
+
 ---
 
 ## 🛠️ Complete Tech Stack
@@ -293,6 +294,7 @@ Problem Solving
 <p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,figma" />
 </p>
+
 ---
 
 ## 🌐 Languages & Technologies
@@ -477,7 +479,9 @@ Applied machine learning work focused on search intelligence, Google Search rank
 </tr>
 </table>
 
-</div>---
+</div>
+
+---
 
 ## 🔬 Machine Learning Workflow
 
@@ -564,6 +568,7 @@ Data → Preprocessing → Feature Engineering
      → Cross-Validation → Hyperparameter Tuning
      → Evaluation → Error Analysis → Deployment
 ```
+
 ---
 
 ## 💼 Experience & Programs
@@ -624,6 +629,7 @@ and practical applications.
 </table>
 
 </div>
+
 ---
 
 ## 📊 GitHub Analytics
@@ -631,13 +637,13 @@ and practical applications.
 <div align="center">
 
 <img
-src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/main/profile/stats.svg"
-height="180"
+src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/main/profile/stats.svg?v=2"
+width="495"
 alt="Ahmed Ali GitHub Stats"/>
 
 <img
-src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/main/profile/top-langs.svg"
-height="180"
+src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/main/profile/top-langs.svg?v=2"
+width="495"
 alt="Ahmed Ali Top Languages"/>
 
 </div>
@@ -665,27 +671,30 @@ alt="Ahmed Ali GitHub Contribution Activity"/>
 
 </div>
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Milestones
 
 <div align="center">
 
 <img
-src="https://github-profile-trophy.vercel.app/?username=Ahmedali3ff&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=2&column=4"
-width="95%"
-alt="GitHub Trophies"/>
+src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/main/profile/trophy.svg?v=2"
+width="495"
+alt="Ahmed Ali GitHub Milestones"/>
 
-</div>---
+</div>
+
+---
 
 ## 🐍 Contribution Snake
 
 <div align="center">
 
 <img
-src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/output/github-contribution-grid-snake.svg"
+src="https://raw.githubusercontent.com/Ahmedali3ff/Ahmedali3ff/gh-pages/github-contribution-grid-snake.svg?v=2"
 width="95%"
 alt="GitHub Contribution Snake"/>
 
 </div>
+
 ---
 
 ## 🎯 Current Focus
@@ -738,7 +747,9 @@ real products
 </tr>
 </table>
 
-</div>---
+</div>
+
+---
 
 ## 🌟 Profile Highlights
 
@@ -749,7 +760,9 @@ real products
 | Machine Learning | Web Development | Data & AI Research | Real-World Solutions |
 | Predictive Modeling | APIs & Backend | Experimentation | End-to-End Projects |
 
-</div>---
+</div>
+
+---
 
 ## 📬 Let's Connect
 
@@ -772,6 +785,7 @@ real products
 **Open to learning, building, collaborating, and creating meaningful technology.**
 
 </div>
+
 ---
 
 <div align="center">

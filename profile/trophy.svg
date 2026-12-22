@@ -1,5 +1,36 @@
-Payment required
-
-DEPLOYMENT_DISABLED
-
-pdx1::gjsnw-1788890294110-a8754da57245
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="96" viewBox="0 0 495 96" role="img" aria-label="Ahmedali3ff GitHub milestones">
+  <style>
+    .card { fill: #ffffff; stroke: #d8dee4; }
+    .title { fill: #1f2328; }
+    .muted { fill: #656d76; }
+    .accent { fill: #0969da; }
+    .track { fill: #eaeef2; }
+    .bar1 { fill: #0969da; } .bar2 { fill: #1a7f37; } .bar3 { fill: #8250df; }
+    .bar4 { fill: #bc4c00; } .bar5 { fill: #cf222e; } .bar6 { fill: #0a7ea4; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #0d1117; stroke: #30363d; }
+      .title { fill: #e6edf3; }
+      .muted { fill: #8b949e; }
+      .accent { fill: #58a6ff; }
+      .track { fill: #21262d; }
+      .bar1 { fill: #58a6ff; } .bar2 { fill: #3fb950; } .bar3 { fill: #a371f7; }
+      .bar4 { fill: #db6d28; } .bar5 { fill: #f85149; } .bar6 { fill: #39c5cf; }
+    }
+</style>
+  <rect class="card" x="0.5" y="0.5" width="494" height="95" rx="10" stroke-width="1"/>
+  <rect class="track" x="12" y="14" width="86" height="68" rx="8"/>
+  <text class="accent" x="55" y="48" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700">4 d</text>
+  <text class="muted" x="55" y="66" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5">Current streak</text>
+  <rect class="track" x="106" y="14" width="86" height="68" rx="8"/>
+  <text class="accent" x="149" y="48" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700">5 d</text>
+  <text class="muted" x="149" y="66" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5">Longest streak</text>
+  <rect class="track" x="200" y="14" width="86" height="68" rx="8"/>
+  <text class="accent" x="244" y="48" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700">33</text>
+  <text class="muted" x="244" y="66" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5">Active days</text>
+  <rect class="track" x="295" y="14" width="86" height="68" rx="8"/>
+  <text class="accent" x="338" y="48" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700">11</text>
+  <text class="muted" x="338" y="66" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5">Languages</text>
+  <rect class="track" x="389" y="14" width="86" height="68" rx="8"/>
+  <text class="accent" x="432" y="48" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700">1.5 yr</text>
+  <text class="muted" x="432" y="66" text-anchor="middle" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5">On GitHub</text>
+</svg>
